@@ -1,0 +1,11 @@
+.build/
+.swiftpm/
+build/
+*.app/
+*.icns
+*.iconset/
+*.log
+*.pid
+preview*.png
+config.json
+.DS_Store

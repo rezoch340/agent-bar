@@ -1,0 +1,36 @@
+{
+  "display": {
+    "port": "auto",
+    "width": 1920,
+    "height": 462,
+    "rotation": 90,
+    "brightness": 85,
+    "jpegQuality": 90,
+    "maxJpegKB": 100,
+    "fps": 30.0,
+    "idleSleepMinutes": 5.0,
+    "calibration": {
+      "warmth": 0.0,
+      "tint": 0.0,
+      "gamma": 1.0,
+      "saturation": 1.0,
+      "gainR": 1.0,
+      "gainG": 1.0,
+      "gainB": 1.0
+    }
+  },
+  "ui": {
+    "theme": "focus",
+    "timezone": "Asia/Shanghai",
+    "showSeconds": false,
+    "maxCards": 4,
+    "showSystemStats": true,
+    "showIdleAgents": true,
+    "idleMaxAgeHours": 24.0
+  },
+  "providers": {
+    "antigravity": true,
+    "codex": true,
+    "claudeCode": true
+  }
+}
